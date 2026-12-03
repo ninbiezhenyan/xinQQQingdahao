@@ -750,7 +750,7 @@ const slides = [
       {name:'红柳羊肉串（招牌）',icon:'🍢',hl:1},{name:'新疆烤包子',icon:'🥟',hl:1},{name:'大盘鸡',icon:'🍗'},{name:'烤馕',icon:'🫓'},{name:'新疆老酸奶',icon:'🥛'}
     ]
   },
-  { type:'category', icon:'<img src="images/cat_yirenshi.png" style="width:90px;height:90px;object-fit:contain;border-radius:12px">', name:'一人食', desc:'快捷实惠 一个人也精彩<br>面食快餐小馆', count:'15家店' },
+  { type:'category', icon:'<img src="images/cat_yirenshi.png" style="width:90px;height:90px;object-fit:contain;border-radius:12px">', name:'一人食', desc:'快捷实惠 一个人也精彩<br>面食快餐小馆', count:'17家店' },
   { type:'restaurant', icon:'🫓', name:'河间驴肉火烧', branch:'胜利路店', tag:'快餐', tagClass:'tag-cyan',
     photo:'images/shop_8.jpg',
     price:29, recommender:'申小红', avatar:'申', dianping:'4.3',
@@ -771,6 +771,17 @@ const slides = [
     rating:4.5,
     dishes:[
       {name:'红烧牛肉面（招牌）',icon:'🍜',hl:1},{name:'羊肉烩面',icon:'🍲',hl:1},{name:'牛肉拌面',icon:'🍜'},{name:'凉拌牛羊杂',icon:'🥩'},{name:'葱油千层饼',icon:'🫓'}
+    ]
+  },
+  { type:'restaurant', icon:'🏡', name:'有风小院', branch:'北院', tag:'融合菜', tagClass:'tag-blue',
+    photo:'images/shop_34.jpg',
+    price:73, recommender:'Nin', avatar:'N', dianping:'4.4',
+    addr:'浦东新区曹路镇群乐村521号',
+    mapQuery:'浦东新区曹路镇群乐村521号有风小院北院',
+    features:['09:30-17:30','云南换装拍照','适合约会','相亲','带孩子','4小时免费停车'],
+    rating:4,
+    dishes:[
+      {name:'围炉煮茶',icon:'🍵',hl:1},{name:'云南小锅米线（招牌）',icon:'🍜',hl:1},{name:'迷你披萨',icon:'🍕'},{name:'蜜桃柠檬茶',icon:'🍋',hl:1},{name:'蜜桃蔓越莓茶',icon:'🍹'}
     ]
   },
   { type:'restaurant', icon:'🍞', name:'小美满', branch:'曹路店', tag:'融合菜', tagClass:'tag-blue',
@@ -839,6 +850,17 @@ const slides = [
       {name:'金强牛肉面（招牌）',icon:'🍜',hl:1},{name:'金强牛腱面',icon:'🥩',hl:1},{name:'二细拌面',icon:'🍜'},{name:'荷包蛋',icon:'🥚'},{name:'泡萝卜',icon:'🥕'}
     ]
   },
+  { type:'restaurant', icon:'🍜', name:'金强牛肉面', branch:'长寿路店', tag:'兰州牛肉面', tagClass:'tag-cyan',
+    photo:'images/shop_36.jpg',
+    price:38, recommender:'TangT', avatar:'T', dianping:'4.5',
+    addr:'普陀区长寿路1118号星方汇广场1楼',
+    mapQuery:'普陀区长寿路1118号星方汇广场金强牛肉面',
+    features:['24小时营业','明档现拉','粗细可选'],
+    rating:4.5,
+    dishes:[
+      {name:'金强牛肉面（招牌）',icon:'🍜',hl:1},{name:'金强牛腱面',icon:'🥩',hl:1},{name:'金强拌面',icon:'🍜'},{name:'小菜',icon:'🥒'},{name:'煎荷包蛋',icon:'🥚'}
+    ]
+  },
   { type:'restaurant', icon:'🍜', name:'西安手工面', branch:'顾唐路店', tag:'陕西手工面', tagClass:'tag-cyan',
     photo:'images/shop_17.jpg',
     price:23, recommender:'TangT', avatar:'T', dianping:'3.6',
@@ -878,7 +900,7 @@ const slides = [
     addr:'浦东新区金桥镇佳林路157号（金高路与佳林路交叉口）',
     mapQuery:'浦东新区佳林路157号魏记小厨',
     features:['11:00-13:30 17:00-21:00','量大实惠','本帮菜'],
-    rating:4.5,
+    rating:3,
     dishes:[
       {name:'金汤大骨（招牌）',icon:'🍖',hl:1},{name:'本帮脆鳝',icon:'🐍',hl:1},{name:'椒盐排条',icon:'🍗'},{name:'山东炒活鸡锅仔',icon:'🍲'},{name:'西湖牛肉羹',icon:'🥣'}
     ]
@@ -973,6 +995,15 @@ const slides = [
     addr:'', mapQuery:'',
     features:[], rating:0, egg:'egg31',
     dishes:[]
+  },
+  // ===== 彩蛋卡 5（shop_35）=====
+  // · 出现频率介于彩蛋三与彩蛋四之间（心仪 23 / 随心 15）
+  { type:'restaurant', icon:'🎁', name:'彩蛋五', branch:'', tag:'', tagClass:'',
+    photo:'images/shop_35.jpg',
+    price:'', recommender:'', avatar:'', dianping:'',
+    addr:'', mapQuery:'',
+    features:[], rating:0, egg:'egg35',
+    dishes:[]
   }
 ];
 
@@ -985,7 +1016,8 @@ const EGGS = [
   { key: 'egg28', xinyi: 20, suixin: 5  },
   { key: 'egg29', xinyi: 11, suixin: 11 },
   { key: 'egg30', xinyi: 26, suixin: 15 },   // 新增两张：出现频率低于前两张
-  { key: 'egg31', xinyi: 33, suixin: 21 }
+  { key: 'egg31', xinyi: 33, suixin: 21 },
+  { key: 'egg35', xinyi: 23, suixin: 15 }    // 彩蛋五：心仪23次/随心15次出现
 ];
 
 // 为每张彩蛋卡建立独立状态
@@ -1051,6 +1083,8 @@ const featureIcons = {
   '09:00-24:00':'🕐','驴肉现做':'🫓','河间风味':'📍',
   '24小时营业':'🕐','老店搬迁':'📦',
   '休闲约会':'💕','网红打卡':'📸','免费停车':'🅿️',
+  '适合约会':'💕','相亲':'💘','带孩子':'👨‍👩‍👧','4小时免费停车':'🅿️',
+  '云南换装拍照':'📸','明档现拉':'👐','粗细可选':'🍜',
   '11:00-22:00':'🕐','螺蛳粉专营':'🍜','辣酱自选':'🌶️',
   '10:30-21:30':'🕐','手工面食':'🤲','陕西风味':'🌾',
   '现炒热菜':'🔥','湘菜下饭':'🍚',
